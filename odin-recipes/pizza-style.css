@@ -1,0 +1,21 @@
+.pizza-body {
+    background-color: rgb(243, 137, 91);
+}
+
+.pizza-description {
+    background-color:rgb(253, 125, 125);
+    border: 1px solid black;
+    border-radius: 5px;
+    padding-left:20px;
+    padding-right:20px;
+    margin: 20px 0 20px 0;
+}
+
+.pizza-text-description {
+    background-color:rgb(243, 205, 205);
+    border: 1px solid white;
+    border-radius: 5px;
+    padding-left:20px;
+    padding-right:20px;
+    margin: 20px 0 20px 0;
+}

@@ -1,0 +1,21 @@
+.djaj-body {
+    background-color: rgb(147, 172, 125);
+}
+
+.djaj-description {
+    background-color:rgb(180, 229, 159);
+    border: 1px solid black;
+    border-radius: 5px;
+    padding-left:20px;
+    padding-right:20px;
+    margin: 20px 0 20px 0;
+}
+
+.djaj-text-description {
+    background-color:rgb(206, 237, 193);
+    border: 1px solid white;
+    border-radius: 5px;
+    padding-left:20px;
+    padding-right:20px;
+    margin: 20px 0 20px 0;
+}
